@@ -12,7 +12,7 @@ gem "actionmailer", "~> 7.2.0"
 gem "actionpack", "~> 7.2.0"
 gem "actionview", "~> 7.2.0"
 gem "activemodel", "~> 7.2.0"
-gem "activerecord", "~> 7.2.0"
+gem "activerecord", "~> 7.2.2"
 gem "activesupport", "~> 7.2.0"
 gem "railties", "~> 7.2.0"
 
